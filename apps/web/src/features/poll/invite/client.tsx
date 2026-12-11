@@ -334,7 +334,7 @@ export function useBallotErrorMessage() {
       case "optionFull":
         return t("ballotErrorOptionFull", {
           defaultValue:
-            "Une des options choisies est maintenant complète. Modifiez votre réponse et réessayez.",
+            "One of the options you chose is now full. Change your answer and try again.",
         });
       case "tooManyRequests":
         return t("newParticipantFormErrorTooManyRequests", {

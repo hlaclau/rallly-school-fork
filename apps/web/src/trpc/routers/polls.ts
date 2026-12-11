@@ -134,7 +134,7 @@ export const polls = router({
           .date()
           .refine(
             (date) => date.getTime() > Date.now(),
-            "La date limite est dans le passé",
+            "Deadline is in the past",
           )
           .optional(),
         maxParticipantsPerOption: z.number().int().min(1).max(10000).optional(),

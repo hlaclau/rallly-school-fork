@@ -135,7 +135,7 @@ export const VotingForm = ({ children }: React.PropsWithChildren) => {
                   : result.reason === "optionFull"
                     ? t("ballotErrorOptionFull", {
                         defaultValue:
-                          "Une des options choisies est maintenant complète. Modifiez votre réponse et réessayez.",
+                          "One of the options you chose is now full. Change your answer and try again.",
                       })
                     : t("actionErrorInternalServerError", {
                         defaultValue: "An internal server error occurred",
