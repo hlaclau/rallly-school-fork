@@ -166,7 +166,7 @@ export const NewParticipantForm = (props: NewParticipantModalProps) => {
       case "optionFull":
         return t("ballotErrorOptionFull", {
           defaultValue:
-            "One of the options you chose is now full. Change your answer and try again.",
+            "Une des options choisies est maintenant complète. Modifiez votre réponse et réessayez.",
         });
       case "tooManyRequests":
         return t("newParticipantFormErrorTooManyRequests", {
