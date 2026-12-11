@@ -135,12 +135,12 @@ export const PollSettingsForm = ({
                 </SettingIcon>
                 <FieldContent>
                   <FieldLabel htmlFor="poll-deadline">
-                    <Trans i18nKey="pollDeadlineTitle" defaults="Expiration" />
+                    <Trans i18nKey="pollDeadlineTitle" defaults="Expiry" />
                   </FieldLabel>
                   <FieldDescription>
                     <Trans
                       i18nKey="pollDeadlineDescription"
-                      defaults="Le sondage se ferme automatiquement à cette date et à cette heure. Laissez vide pour le garder ouvert."
+                      defaults="The poll closes automatically at this date and time. Leave empty to keep it open."
                     />
                   </FieldDescription>
                 </FieldContent>
@@ -169,13 +169,13 @@ export const PollSettingsForm = ({
                   <FieldLabel htmlFor="max-participants-per-option">
                     <Trans
                       i18nKey="maxParticipantsPerOptionTitle"
-                      defaults="Limite de participants par option"
+                      defaults="Participant limit per option"
                     />
                   </FieldLabel>
                   <FieldDescription>
                     <Trans
                       i18nKey="maxParticipantsPerOptionDescription"
-                      defaults="Une fois qu'une option atteint ce nombre de réponses « oui », plus personne ne peut y répondre « oui ». Laissez vide pour ne pas fixer de limite."
+                      defaults="Once an option has this many yes answers, nobody else can answer yes to it. Leave empty for no limit."
                     />
                   </FieldDescription>
                 </FieldContent>
